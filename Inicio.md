@@ -8,7 +8,7 @@ Cómo contribuir
 
 
 
-Crea una página para cada calle o plaza (ej: Calle-Alcoy.md) usando el Formulario de Recogida de Datos.
+Crea una página para cada calle o plaza (ej: de-Alcoy-Calle.md) usando el Formulario de Recogida de Datos.
 
 
 
@@ -28,123 +28,7 @@ Firma tus aportaciones con nombre y fecha.
 
 
 
-10 de Abril, Calle
-
-
-
-11 de Noviembre, Calle
-
-
-
-12 de Octubre, Calle
-
-
-
-13 de Mayo, Calle
-
-
-
-14 de Abril, Calle
-
-
-
-15 de Mayo, Calle
-
-
-
-16 de Julio, Calle
-
-
-
-18 de Julio, Calle
-
-
-
-19 de Marzo, Calle
-
-
-
-1º de Mayo, Calle
-
-
-
-20 de Junio, Calle
-
-
-
-24 de Agosto, Calle
-
-
-
-25 de Abril, Calle
-
-
-
-26 de Febrero, Calle
-
-
-
-28 de Febrero, Calle
-
-
-
-2º de Mayo, Calle
-
-
-
-3 de Mayo, Calle
-
-
-
-5 de Marzo, Calle
-
-
-
-8 de Marzo, Calle
-
-
-
-9 de Octubre, Calle
-
-
-
-Abadía, Calle
-
-
-
-Abadía, Plaza
-
-
-
-Abastos, Calle
-
-
-
-Abejas, Calle
-
-
-
-Abeto, Calle
-
-
-
-Abetos, Calle
-
-
-
-Abades, Calle
-
-
-
-Abanicos, Calle
-
-
-
-Abanto, Calle
-
-
-
-Acequia, Calle
+al Colegio, Camino
 
 
 
@@ -152,51 +36,35 @@ Alcoy, Calle
 
 
 
-Alfarería, Calle
+Alfareros, Calle
 
 
 
-Alto de la Cruz, Calle
+de Alchubet, Camino
 
 
 
-Altozano, Plaza
+Altas, Calle de las Cruces
 
 
 
-Ángel, Calle
+de Azorín, Calle
 
 
 
-Anselmo Juan, Calle
+Bajas, Calle de las Cruces
 
 
 
-Antonio Machado, Calle
+Barberán y Collar, Calle
 
 
 
-Arrabal, Calle
+de Barranco, Calle
 
 
 
-Arturo Esparza, Calle
-
-
-
-Ausias March, Calle
-
-
-
-Balsa, Calle
-
-
-
-Barranco, Calle
-
-
-
-Benavente, Calle
+Barranco de la Escalera, Calle
 
 
 
@@ -204,39 +72,39 @@ Biar, Calle
 
 
 
-Blasco Ibáñez, Calle
+de Bisbe, Calle
 
 
 
-Buenos Aires, Calle
+Buenavista, Calle
 
 
 
-Calvario, Calle
+Calderón de la Barca, Calle
 
 
 
-Cañada, Calle
+Camino, Calle
 
 
 
-Canalejas, Calle
+Cardenal Payá, Calle
 
 
 
-Cano, Calle
+de Carmen, Plaza
 
 
 
-Cantarerías, Calle
+de Caseta Fonso, Camino
 
 
 
-Cantó, Calle
+de Castalla, Avenida
 
 
 
-Castalla, Calle
+Cecilia, Calle
 
 
 
@@ -244,19 +112,19 @@ Cervantes, Calle
 
 
 
-Ciprés, Calle
+de Chopet, Camino
 
 
 
-Colón, Calle
+Circunvalación, Calle
 
 
 
-Comunidad Valenciana, Avenida
+de la Constitució, Avinguda
 
 
 
-Concepción, Calle
+de la Constitución, Avenida
 
 
 
@@ -264,19 +132,19 @@ de la Constitución, Plaza
 
 
 
-de la Ermita, Plaza
+Cura Antonio Genovés, Calle
 
 
 
-de la Paz, Avenida
+Doctor Esquerdo, Calle
 
 
 
-de los Dolores, Plaza
+Doctor Manuel Segura, Calle
 
 
 
-Doctor Fleming, Calle
+Doctor Salcedo, Calle
 
 
 
@@ -284,23 +152,19 @@ Doctor Sapena, Calle
 
 
 
-Dos de Mayo, Calle
+El Pardo, Calle
 
 
 
-Echegaray, Calle
+de la Empedrada, Calle
 
 
 
-Elche, Calle
+de Enric Valor, Carrer
 
 
 
-Ermita, Camino
-
-
-
-Escuelas, Calle
+de las Eras, Calle
 
 
 
@@ -308,7 +172,11 @@ España, Plaza
 
 
 
-Estación, Calle
+Eusebio Sempere, Calle
+
+
+
+Fabanella, Calle
 
 
 
@@ -316,47 +184,39 @@ Federico García Lorca, Calle
 
 
 
-Feria, Calle
+Ferrándiz, Calle
 
 
 
-Forment, Calle
+de la Font, Plaça
 
 
 
-Fray Bartolomé, Calle
+de la Fuente, Plaza
 
 
 
-Fuente, Calle
+Gabriel Miró, Calle
 
 
 
-García Berlanga, Calle
+General Herrero, Calle
 
 
 
-Generalísimo, Calle
+Gregal, Carrer
 
 
 
-Glorieta, Calle
+Higueras, Calle
 
 
 
-Gran Vía, Avenida
+Hort de les Monges, Carrer
 
 
 
-Hermanos Bernabéu, Calle
-
-
-
-Horno, Calle
-
-
-
-Huertos, Calle
+Huerto de las Monjas, Calle
 
 
 
@@ -364,7 +224,11 @@ Ibi, Calle
 
 
 
-Industria, Calle
+de la Industria, Avenida
+
+
+
+Isabel Llorens Guill, Calle
 
 
 
@@ -372,11 +236,23 @@ Jaime I, Calle
 
 
 
+Jaime I, Pasaje
+
+
+
+Joanot Martorell, Calle
+
+
+
+Joaquín Blume, Calle
+
+
+
+Jorge Guillén, Calle
+
+
+
 Jorge Juan, Calle
-
-
-
-José Antonio, Calle
 
 
 
@@ -384,11 +260,7 @@ José María Pemán, Calle
 
 
 
-Juan Carlos I, Calle
-
-
-
-Juan de la Cierva, Calle
+Juan de Juanes, Carrer
 
 
 
@@ -396,27 +268,43 @@ Juan XXIII, Calle
 
 
 
-Júcar, Calle
+Juguete, Calle
 
 
 
-Larga, Calle
+Llebeig, Calle
 
 
 
-Lepanto, Calle
+Llevante, Carrer
 
 
 
-Libertad, Calle
+Maestra Carmen Solver Bellvert, Calle
 
 
 
-Lope de Vega, Calle
+Maestra Concepción Muñoz, Calle
 
 
 
-Luis Buñuel, Calle
+Maestra Jacinta Boix, Calle
+
+
+
+Maestro Cabanes Ballester, Calle
+
+
+
+Maestro Chapí, Calle
+
+
+
+Maestro Giner, Calle
+
+
+
+Maestro Joaquín Zapater, Calle
 
 
 
@@ -424,7 +312,35 @@ Maestro Serrano, Calle
 
 
 
-Manzanares, Calle
+Maestro Tárrega, Calle
+
+
+
+de la Malva, Plaza
+
+
+
+Mar, Calle
+
+
+
+Mariano Benlliure, Calle
+
+
+
+Marjal, Polígono Industrial
+
+
+
+Marjal la 02, Plaça
+
+
+
+Martín Belda Mencías, Calle
+
+
+
+Matrimonio Juan Móra, Calle
 
 
 
@@ -432,51 +348,119 @@ Mayor, Calle
 
 
 
-Médico Cortés, Calle
+Mercado, Calle
 
 
 
-Médico Pascual, Calle
+Migjorn, Carrer
 
 
 
-Miguel Hernández, Calle
+Monca, Calle
 
 
 
-Molinos, Calle
+Montecarlo, Calle
 
 
 
-Moratalla, Calle
+de la Muñeca, Avenida
 
 
 
-Murcia, Calle
+de las Neus, Carrer
 
 
 
-Norte, Calle
+de las Nieves, Calle
 
 
 
-Obispo Orberá, Calle
+Nostre Senyor Robat, Calle
 
 
 
-Olmos, Calle
+Nueva, Calle
 
 
 
-Pablo Picasso, Calle
+Obispo, Calle
 
 
 
-Palacios, Calle
+Olivaters, Carrer
 
 
 
-Paseo, Calle
+Óscar Esplá, Calle
+
+
+
+Padre Antonio Santonja, Calle
+
+
+
+Padre Navarro, Calle
+
+
+
+Padre Pedro Juan de Molina, Calle
+
+
+
+Pared del Real, Calle
+
+
+
+de las Parras, Calle
+
+
+
+Partida Camilo, Camino
+
+
+
+Partida Molins, Camí
+
+
+
+Partida Prats, Camino
+
+
+
+Pascual Sempere, Pasaje
+
+
+
+de la Patronal, Calle
+
+
+
+de la Pau, Avinguda
+
+
+
+de la Paz, Avenida
+
+
+
+Pedrera, Calle
+
+
+
+Pedro Quilis Prats, Calle
+
+
+
+Pepito, Calle
+
+
+
+Pepito el del Xorret, Carrer
+
+
+
+Pileta, Calle
 
 
 
@@ -484,19 +468,47 @@ Pintor Sorolla, Calle
 
 
 
-Poeta Alberola, Calle
+Ponent, Calle
 
 
 
-Poeta Zorrilla, Calle
+Portal, Calle
 
 
 
-Puebla, Calle
+Pósito, Calle
 
 
 
-Rambla, Calle
+de la Princesa, Calle
+
+
+
+Primero de Mayo, Avenida
+
+
+
+Primer de Maig, Avenida
+
+
+
+de la Provincia, Avenida
+
+
+
+Providencia, Calle
+
+
+
+Rabosí, Calle
+
+
+
+Rafael Altamira, Calle
+
+
+
+Ramón y Cajal, Plaza
 
 
 
@@ -504,19 +516,11 @@ Reyes Católicos, Calle
 
 
 
-Rincón, Calle
-
-
-
-Río, Calle
-
-
-
 San Antonio, Calle
 
 
 
-San Bartolomé, Calle
+San Cristóbal, Calle
 
 
 
@@ -524,19 +528,35 @@ San Isidro, Calle
 
 
 
+San Jaime, Calle
+
+
+
 San José, Calle
 
 
 
-San Juan, Calle
+San Pancracio, Calle
 
 
 
-San Pascual, Calle
+San Vicente, Plaza
 
 
 
-Santa Bárbara, Calle
+Santa Ana, Calle
+
+
+
+Santa Cecilia, Calle
+
+
+
+Santa Lucía, Calle
+
+
+
+Santa Rita, Calle
 
 
 
@@ -544,27 +564,59 @@ Santo Domingo, Calle
 
 
 
-Sargento, Calle
+Sants Metges, Carrer
 
 
 
-Severo Ochoa, Calle
+Sauco, Calle
 
 
 
-Tamarit, Calle
+Sax, Calle
 
 
 
-Teatro, Calle
+de Sax Villena, Calle
 
 
 
-Tirso de Molina, Calle
+de la Serra Mariola, Carrer
 
 
 
-Torreta, Calle
+Sierra Mariola, Calle
+
+
+
+Sindicats, Calle
+
+
+
+Tejar, Calle
+
+
+
+Todos los Santos, Calle
+
+
+
+Tormito, Calle
+
+
+
+Tornet, Carrer
+
+
+
+Tramuntana, Carrer
+
+
+
+del Trabajo, Calle
+
+
+
+de los Trabajadores, Avenida
 
 
 
@@ -572,7 +624,31 @@ Valencia, Calle
 
 
 
+Valencià, Calle
+
+
+
+V Centenario del Descubrimiento de América, Avenida
+
+
+
 Vicente Blasco Ibáñez, Calle
+
+
+
+Vicente Navarro, Calle
+
+
+
+Vicente Sempere Bernabéu, Calle
+
+
+
+de la Virgen, Paseo
+
+
+
+Virgen de la Salud, Calle
 
 
 
@@ -580,11 +656,31 @@ Virgen de la Salud, Plaza
 
 
 
-Virgen de Montserrat, Calle
+Virgen Salud, Calle
 
 
 
-Virgen del Rosario, Calle
+Villena, Calle
+
+
+
+37, Plaça
+
+
+
+dels Molins, Camí
+
+
+
+dels Pous, Camí
+
+
+
+dels Sants Metges, Carrer
+
+
+
+de la Fita, Camí
 
 Recursos
 
@@ -603,3 +699,5 @@ Guía de estilo (pendiente de crear)
 Contacto: [Inserta email o forma de contacto para colaboradores]
 
 Footer
+
+© 2025 GitHub, Inc.
