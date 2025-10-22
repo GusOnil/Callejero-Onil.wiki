@@ -1,11 +1,11 @@
 <html>
 <body>
-<!--StartFragment--><h2 dir="ltr" data-pm-slice="1 3 []">Ficha de la Calle</h2>
+<!--StartFragment--><h2 dir="ltr" data-pm-slice="1 3 []">Ficha de la Calle Alcoy /Alcoi</h2>
 Campo | Detalles
 -- | --
-Nombre | [Nombre oficial de la calle o plaza]
-Origen del nombre | [Explicación del origen, ej: "Nombrada en honor a X, según fuente Y."]
-Datos relevantes | [Breve biografía o datos sobre el nombre, 2-3 párrafos.]
+Nombre Calle Alcoy
+Origen del nombre |Denominada así por ser arranque de la carretera comarcal direccion a Alcoy, Banyeres, de hecho en el catastro figura como Ctra Onil, Alcoy
+Datos relevantes | 
 Año de construcción | [Año o rango de años de la mayoría de edificios, con fuente si es posible.]
 Edificios públicos | - [Edificio 1: descripción, año, estado actual.]- [Edificio 2: detalles.]
 Personajes notables | - [Persona 1: nació/vivió aquí, años, conocido por X.]- [Persona 2: detalles.]
