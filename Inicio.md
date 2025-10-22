@@ -40,19 +40,11 @@ Alfareros, Calle
 
 
 
-de Alchubet, Camino
+del Aljubet, Camino
 
 
 
-Altas, Calle de las Cruces
-
-
-
-de Azorín, Calle
-
-
-
-Bajas, Calle de las Cruces
+Azorín, Calle
 
 
 
@@ -130,6 +122,9 @@ de la Constitución, Avenida
 
 de la Constitución, Plaza
 
+Cruces Altas, Calle
+
+Cruces Bajas,
 
 
 Cura Antonio Genovés, Calle
